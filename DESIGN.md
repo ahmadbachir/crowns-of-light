@@ -1,0 +1,2 @@
+# Teejan Al Nour
+Follow approved screens 05 and 06. Source Serif 4 headings and DM Sans controls, Noto Sans Arabic for RTL. Pine ink on ivory, brass fine rules, sage selection and explicit text status. Match the arch to the photo. Staff surfaces inherit the schedule rows and family navigation. Keep demo tools distinct from product navigation.
